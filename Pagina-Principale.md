@@ -6,6 +6,6 @@
 * Giulia Pizzolato (github: giuliapiz -> link al profilo)
 * Marco Giovanni Pellizzari (github: Amlach0 -> link al profilo)
 
-Link alla wiki sul **product backlog**: _https://github.com/valeriamoliterno/AllYouCanOrder.wiki.git_
+Link alla wiki sul **product backlog**: _https://github.com/valeriamoliterno/AllYouCanOrder/wiki/Product-Backlog_
 
 Link alla wiki sullo **sprint #1 backlog**: _https://github.com/valeriamoliterno/AllYouCanOrder.wiki.git_
