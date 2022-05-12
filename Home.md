@@ -2,9 +2,9 @@
 
 **Team members**:
 * Valeria Moliterno (github: valeriamoliterno -> _https://github.com/valeriamoliterno_)
-* Alice Rizzo (github: rialii -> link al profilo)
-* Giulia Pizzolato (github: giuliapiz -> link al profilo)
-* Marco Giovanni Pellizzari (github: Amlach0 -> link al profilo)
+* Alice Rizzo (github: rialii -> _https://github.com/rialii_)
+* Giulia Pizzolato (github: giuliapiz -> _https://github.com/giuliapiz_)
+* Marco Giovanni Pellizzari (github: Amlach0 -> _https://github.com/Amlach0_)
 
 Link alla wiki sul **product backlog**: _https://github.com/valeriamoliterno/AllYouCanOrder/wiki/Product-Backlog_
 
