@@ -8,6 +8,6 @@
 
 Link alla wiki sul **product backlog**: _https://github.com/valeriamoliterno/AllYouCanOrder/wiki/Product-Backlog_
 
-Link alla wiki sullo **sprint #1 backlog**: _https://github.com/valeriamoliterno/AllYouCanOrder.wiki.git_
+Link alla wiki sullo **sprint #1 backlog**: _https://github.com/valeriamoliterno/AllYouCanOrder/wiki/Sprint-%231-Backlog_
 
-definizione di done
+**Definizione di done**
