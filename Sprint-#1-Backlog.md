@@ -36,6 +36,7 @@ https://docs.google.com/spreadsheets/d/1tFCUHles7Wc6MoY_qcLK2qiQx2_eJzNddwfWx5i5
 
 #### Burndown chart:
 Dal momento che abbiamo cambiato lo sprint backlog abbastanza presto, abbiamo basato la nostra burndown chart sulla seconda tabella. 
+![image](https://user-images.githubusercontent.com/90142421/169824616-024ed344-c9d1-473e-b82f-ac4f7023c7c5.png)
 
 ## Test cases 
 (Inserire link allo spreadsheet dei test cases per lo sprint)
