@@ -43,9 +43,15 @@ https://docs.google.com/spreadsheets/d/1--n8j630IW02FAuD_EvpXvB7nzY8n8Pj24ghEyRo
 ## Sprint review 
 
 (Commentare aspetti rilevanti del meeting: demo e discussione successiva)
+
 ## Product backlog refinement 
-(Commentare aspetti rilevanti del meeting e variazioni al product 
-backlog)
+Durante il primo meeting ci siamo accorti di una criticità: la user story "ordine" sarebbe dovuta essere divisa in cinque user stories più piccole: 
+* mostra ordine
+* menu
+* aggiunta a carrello
+* rimozione da carrello
+* inviare ordine
+Abbiamo deciso di far tenere alla stessa persona tutte e cinque le stories, poiché sono tutte strettamente connesse e sarebbe stato impossibile svolgerne una senza lo sviluppo delle altre. 
 
 ## Sprint retrospective 
 (Commentare conclusioni del meeting, cosa ha funzionato, cosa no, adozione 
@@ -53,14 +59,3 @@ di pratiche “agile”, dinamiche di gruppo, spunti per il prossimo sprint, etc
 
 Le ore dei task non comprendono tutte le ore per familiarizzare con i tool e i linguaggi che non conoscevamo prima di questo corso. 
 Questo ha portato a impiegare molte più ore delle 130 inizialmente previste. 
-Inoltre, durante uno dei daily scrum effettuati nella prima parte dello sprint, ci siamo accorti di una criticità: la user story "ordine" sarebbe dovuta essere divisa in cinque user stories più piccole: 
-* mostra ordine
-* menu
-* aggiunta a carrello
-* rimozione da carrello
-* inviare ordine
-Abbiamo deciso di far tenere alla stessa persona tutte e cinque le stories, poiché sono tutte strettamente connesse e sarebbe stato impossibile svolgerne una senza lo sviluppo delle altre. Inoltre, la base del codice era già stata imbastita per tutte. 
-Questo ha comportato che un membro del gruppo svolgesse molto più lavoro di quello previsto. La suddivisione della mole di lavoro verrà quindi aggiusta ridimensionandola durante il secondo sprint. 
-Infine, abbiamo sottostimato le ore da dedicare a ciascun task.
-Abbiamo quindi creato una tabella aggiornata, in cui riportiamo la nuova suddivisione e le effettive ore impiegate per ciascun task. 
-Questa è riportata insieme all'originale tabella degli estimate nella sezione "Sprint backlog" di "Sprint planning". 
