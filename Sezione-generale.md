@@ -13,8 +13,8 @@ La strategia di branching utilizzata è GitHub flow, ovvero, quando aggiungiamo 
 
 
 # Definizione di Done
-Definiamo un task come done se ha queste caratteristiche
+Definiamo un task come *done* se ha queste caratteristiche
 * il codice è adeguatamente commentato
 * il codice non da errori
 * il codice fa quello che deve fare (primo sprint, in ambito locale)
-* il codice è committed (secondo sprint, anche merged)
+* il codice è committed
