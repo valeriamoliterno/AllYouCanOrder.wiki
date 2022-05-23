@@ -19,9 +19,11 @@ In primo luogo, abbiamo effettuato un meeting di due ore (1 per settimana di spr
 * Estimate
 > Utilizzando la strategia del planning poker, abbiamo stimato le ore previste per ciascun task.
 * How to
-
+> Lavorando singolarmente, ognuno ha scritto una parte degli how to, che sono poi stati letti davanti a tutti ed eventualmente modificati. 
 * Estimate per task
+> Abbiamo suddiviso ciascuna user story in 7 task e assegnato i relativi estimate per ognuno. 
 * Divisione del lavoro
+> Ognuno ha espresso le proprie preferenze per i task da svolgere e abbiamo cercato di dividerli equamente (fallendo miseramente, vedere ultimo paragrafo). 
 
 ### Sprint backlog
 In questa tabella sono presenti le stime che abbiamo effettuato durante il primo meeting. 
