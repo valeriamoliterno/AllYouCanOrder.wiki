@@ -6,6 +6,9 @@
 * Giulia Pizzolato mat:209747 (github: giuliapiz -> _https://github.com/giuliapiz_)
 * Marco Giovanni Pellizzari mat: 209883 (github: Amlach0 -> _https://github.com/Amlach0_)
 
+**Project idea**:
+“_**All you can order**_” è un sito web pensato per aiutare i ristoranti che propongono la formula “All you can eat” nella gestione degli ordini al tavolo. 
+
 Link alla pagina *apiary*: _https://allyoucanorder.docs.apiary.io/#_
 
 Link alla wiki sulla **sezione generale**: _https://github.com/valeriamoliterno/AllYouCanOrder/wiki/Product-Backlog_
