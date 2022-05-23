@@ -1,10 +1,10 @@
 **Project**: All You Can Order
 
 **Team members**:
-* Valeria Moliterno valeria.moliterno@studenti.unitn.it (github: valeriamoliterno -> _https://github.com/valeriamoliterno_)
-* Alice Rizzo alice.rizzo@studenti.unitn.it (github: rialii -> _https://github.com/rialii_)
-* Giulia Pizzolato giulia.pizzolato@studenti.unitn.it (github: giuliapiz -> _https://github.com/giuliapiz_)
-* Marco Giovanni Pellizzari marco.pellizzari@studenti.unitn.it (github: Amlach0 -> _https://github.com/Amlach0_)
+* Valeria Moliterno mat:209488 (github: valeriamoliterno -> _https://github.com/valeriamoliterno_)
+* Alice Rizzo mat:214179 (github: rialii -> _https://github.com/rialii_)
+* Giulia Pizzolato mat:209747 (github: giuliapiz -> _https://github.com/giuliapiz_)
+* Marco Giovanni Pellizzari mat: 209883 (github: Amlach0 -> _https://github.com/Amlach0_)
 
 Link alla pagina *apiary*: _https://allyoucanorder.docs.apiary.io/#_
 
