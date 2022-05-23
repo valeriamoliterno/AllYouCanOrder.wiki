@@ -10,7 +10,7 @@ La cartella principale contiene index.js e il resto del codice è suddiviso nell
 La strategia di branching utilizzata è GitHub flow, ovvero, quando aggiungiamo nuove funzionalità, creiamo una feature branch e poi facciamo il merge. 
 
 # Product backlog
-Questo product backlog è basato sulla modifica effettuata durante il primo sprint. Maggiori informazioni sono presenti nella sezione del primo sprint. 
+Questo product backlog è basato sulla modifica effettuata alla fine del primo sprint. Maggiori informazioni sono presenti nella sezione del primo sprint. 
 <html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
