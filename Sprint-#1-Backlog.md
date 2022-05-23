@@ -6,8 +6,6 @@ Ci proponiamo di fare almeno un design di base, lasciando facoltativo un miglior
 Ignoriamo, inoltre, per questo sprint anche il testing e il deploy. 
 
 ## Sprint Planning 
-(Commentare aspetti rilevanti del meeting + inserire link allo Sprint Backlog con 
-tabella e burndown chart)
 In primo luogo, abbiamo effettuato un meeting di due ore (1 per settimana di sprint), in cui sono state decise le seguenti cose: 
 * Definizione di done 
 > che è stata inserita nella sezione generale
