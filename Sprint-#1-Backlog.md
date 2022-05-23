@@ -15,31 +15,30 @@ In primo luogo, abbiamo effettuato un meeting di due ore (1 per settimana di spr
 > che è stato inserito qui sopra
 * Decisione delle ore 
 > Ciascuno di noi ha fatto una stima delle ore che poteva dedicare al progetto durante questo sprint. 
-> Il totale è arrivato a 100 ore. 
+> Il totale è arrivato a 130 ore. 
 * Estimate
 > Utilizzando la strategia del planning poker, abbiamo stimato le ore previste per ciascun task.
-* How to
-> Lavorando singolarmente, ognuno ha scritto una parte degli how to, che sono poi stati letti davanti a tutti ed eventualmente modificati. 
+* How to demo
+> Lavorando singolarmente, ognuno ha scritto una parte degli how to demo, che sono poi stati letti davanti a tutti ed eventualmente modificati. 
 * Estimate per task
 > Abbiamo suddiviso ciascuna user story in 7 task e assegnato i relativi estimate per ognuno. 
 * Divisione del lavoro
-> Ognuno ha espresso le proprie preferenze per i task da svolgere e abbiamo cercato di dividerli equamente (fallendo miseramente, vedere ultimo paragrafo). 
+> Ognuno ha espresso le proprie preferenze per i task da svolgere
 
 ### Sprint backlog
 In questa tabella sono presenti le stime che abbiamo effettuato durante il primo meeting. 
-Nel corso del lavoro abbiamo realizzato che avevamo sottostimato molti tasks e strutturato male alcune user stories. Abbiamo quindi deciso di creare una seconda tabella "aggiornata" più fedele al tempo e alle modalità del lavoro effettivamente svolto. (per maggiori informazioni, invitiamo a guardare la sezione sprint retrospective)
+Abbiamo realizzato che avevamo sottostimato molti tasks e strutturato male alcune user stories. Abbiamo quindi deciso di creare una nuova tabella "aggiornata" più fedele al tempo e alle modalità del lavoro effettivamente svolto. 
 
-#### Sprint backlog: tabella meeting 
-https://docs.google.com/spreadsheets/d/1UeDW9r3nrLbDtdML5IXxRFP1XNv7O4klWC5oLYSWaC4/edit?usp=sharing
-#### Sprint backlog: tabella aggiornata con valori effettivi
+#### Sprint backlog: tabella aggiornata 
 https://docs.google.com/spreadsheets/d/1tFCUHles7Wc6MoY_qcLK2qiQx2_eJzNddwfWx5i5uX4/edit?usp=sharing
 
-#### Burndown chart:
-Dal momento che abbiamo cambiato lo sprint backlog abbastanza presto, abbiamo basato la nostra burndown chart sulla seconda tabella. 
+#### Burndown chart: 
 ![image](https://user-images.githubusercontent.com/90142421/169824616-024ed344-c9d1-473e-b82f-ac4f7023c7c5.png)
 
+Partendo dalle 132 inizialmente assegnate, siamo arrivati a un totale di 34 ore mancanti e abbiamo quindi svolto circa il 75% delle ore previste. 
+
 ## Test cases 
-(Inserire link allo spreadsheet dei test cases per lo sprint)
+https://docs.google.com/spreadsheets/d/1--n8j630IW02FAuD_EvpXvB7nzY8n8Pj24ghEyRoTL0/edit?usp=sharing
 
 ## Sprint review 
 
@@ -47,12 +46,13 @@ Dal momento che abbiamo cambiato lo sprint backlog abbastanza presto, abbiamo ba
 ## Product backlog refinement 
 (Commentare aspetti rilevanti del meeting e variazioni al product 
 backlog)
+
 ## Sprint retrospective 
 (Commentare conclusioni del meeting, cosa ha funzionato, cosa no, adozione 
 di pratiche “agile”, dinamiche di gruppo, spunti per il prossimo sprint, etc.)
 
 Le ore dei task non comprendono tutte le ore per familiarizzare con i tool e i linguaggi che non conoscevamo prima di questo corso. 
-Questo ha portato a impiegare molte più ore delle 100 inizialmente previste. 
+Questo ha portato a impiegare molte più ore delle 130 inizialmente previste. 
 Inoltre, durante uno dei daily scrum effettuati nella prima parte dello sprint, ci siamo accorti di una criticità: la user story "ordine" sarebbe dovuta essere divisa in cinque user stories più piccole: 
 * mostra ordine
 * menu
