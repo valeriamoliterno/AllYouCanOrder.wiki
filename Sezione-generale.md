@@ -1,16 +1,16 @@
 # Organizzazione Repository
 
 La cartella principale contiene index.js e il resto del codice è suddiviso nelle seguenti cartelle: 
-* static => qui c'è tutto il front end dell'app che contengono i file .html e gli script
-* app => qui c'è tutto il backend dell'app, ovvero i metodi REST per le chiamate API divisi per categorie
-> * models => qui ci sono gli schemi del database
+* static => In questa cartella c'è tutto il front end dell'app (file .html e script)
+* app => in questa cartella c'è tutto il backend dell'app, ovvero i metodi REST per le chiamate API divisi per categorie. 
+> * models => in questa cartella ci sono gli schemi del database
 * img => in questa cartella sono presenti le immagini utilizzate
 
 # Strategia di Branching
-La strategia di branching utilizzata è GitHub flow, ovvero, quando aggiungiamo nuove funzionalità, creiamo una feature branch e poi facciamo il merge. 
+La strategia di branching utilizzata è GitHub flow. Questo vuol dire che quando aggiungiamo nuove funzionalità, creiamo una feature branch e poi facciamo il merge. 
 
 # Product backlog
-Questo product backlog è basato sulla modifica effettuata alla fine del primo sprint. Maggiori informazioni sono presenti nella sezione del primo sprint. 
+Questo product backlog è basato sulla modifica effettuate all'inizio e alla fine del primo sprint. Maggiori informazioni sono presenti nella sezione del primo sprint. 
 <html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
