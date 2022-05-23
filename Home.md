@@ -12,9 +12,3 @@ Link alla wiki sul **product backlog**: _https://github.com/valeriamoliterno/All
 
 Link alla wiki sullo **sprint #1 backlog**: _https://github.com/valeriamoliterno/AllYouCanOrder/wiki/Sprint-%231-Backlog_
 
-**Definizione di done**
-Definiamo un task come *done* se ha queste caratteristiche:
-* il codice è adeguatamente commentato
-* il codice non da errori
-* il codice fa quello che deve fare (primo sprint, in ambito locale)
-* il codice è committed
