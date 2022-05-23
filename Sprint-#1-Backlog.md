@@ -48,7 +48,7 @@ Durante il meeting della durata di due ore, come consigliato, abbiamo controllat
 Non sono emerse particolari criticità. 
 
 ## Product backlog refinement 
-A fine sprint, abbiamo nuovamente analizzato il nostro product backlog. Dopo che a lezione abbiamo parlato di login, ci siamo resi conto di aver notevolmente sottostimato la user story "log in" e ne abbiamo aumentato la stima in ore. Il link soprastante riporta la tabella con le ore già aggiornate. 
+A fine sprint, abbiamo nuovamente analizzato il nostro product backlog. Dopo che a lezione abbiamo parlato di login, ci siamo resi conto di aver notevolmente sottostimato la user story "log in" e ne abbiamo aumentato la stima in ore. Similmente, abbiamo eliminato la user story logout, comprendendo che questo sarebbe avvenuto automaticamente una volta scaduto il token. Il link soprastante riporta la tabella con le ore e le stories aggiornate. 
 
 ## Sprint retrospective 
 In conclusione, ci sentiamo soddisfatti di come è andato questo sprint, dal momento che siamo riusciti a raggiungere il goal prefissato all'inizio. Nonostante ciò, abbiamo dedicato al progetto molto più tempo di quello che ci eravamo prefissati: le ore assegnate ai task non comprendono infatti il numeroso tempo che abbiamo impiegato per familiarizzare con i tool e i linguaggi che non conoscevamo prima di questo corso. 
