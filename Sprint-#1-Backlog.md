@@ -39,7 +39,7 @@ https://docs.google.com/spreadsheets/d/1tFCUHles7Wc6MoY_qcLK2qiQx2_eJzNddwfWx5i5
 ![image](https://user-images.githubusercontent.com/90142421/169824616-024ed344-c9d1-473e-b82f-ac4f7023c7c5.png)
 
 Partendo dalle 132 inizialmente assegnate, siamo arrivati a un totale di 34 ore mancanti e abbiamo quindi svolto circa il 75% delle ore previste. 
-
+Ovviamente, tutto il lavoro non è stato svolto negli ultimi giorni, ma abbiamo preferito inserire nelle branches soltanto codice ben commentato e funzionante.
 ## Test cases 
 https://docs.google.com/spreadsheets/d/1--n8j630IW02FAuD_EvpXvB7nzY8n8Pj24ghEyRoTL0/edit?usp=sharing
 
