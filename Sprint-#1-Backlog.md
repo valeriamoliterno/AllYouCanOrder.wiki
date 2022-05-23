@@ -26,8 +26,13 @@ In primo luogo, abbiamo effettuato un meeting di due ore (1 per settimana di spr
 > Ognuno ha espresso le proprie preferenze per i task da svolgere
 
 ### Sprint backlog
-In questa tabella sono presenti le stime che abbiamo effettuato durante il primo meeting. 
-Abbiamo realizzato che avevamo sottostimato molti tasks e strutturato male alcune user stories. Abbiamo quindi deciso di creare una nuova tabella "aggiornata" più fedele al tempo e alle modalità del lavoro effettivamente svolto. 
+Durante il primo meeting ci siamo accorti di una criticità: la user story "ordine" sarebbe dovuta essere divisa in cinque user stories più piccole: 
+* mostra ordine
+* menu
+* aggiunta a carrello
+* rimozione da carrello
+* inviare ordine
+Abbiamo inoltre realizzato che avevamo sottostimato molti tasks. Abbiamo quindi deciso di creare una nuova tabella "aggiornata" più fedele al tempo e alle modalità del lavoro. 
 
 #### Sprint backlog: tabella aggiornata 
 https://docs.google.com/spreadsheets/d/1tFCUHles7Wc6MoY_qcLK2qiQx2_eJzNddwfWx5i5uX4/edit?usp=sharing
@@ -41,21 +46,13 @@ Partendo dalle 132 inizialmente assegnate, siamo arrivati a un totale di 34 ore 
 https://docs.google.com/spreadsheets/d/1--n8j630IW02FAuD_EvpXvB7nzY8n8Pj24ghEyRoTL0/edit?usp=sharing
 
 ## Sprint review 
-
-(Commentare aspetti rilevanti del meeting: demo e discussione successiva)
+Durante il meeting della durata di due ore, come consigliato, abbiamo controllato che tutto funzionasse come descritto nella sezione how to demo. 
+Non sono emerse particolari criticità. 
 
 ## Product backlog refinement 
-Durante il primo meeting ci siamo accorti di una criticità: la user story "ordine" sarebbe dovuta essere divisa in cinque user stories più piccole: 
-* mostra ordine
-* menu
-* aggiunta a carrello
-* rimozione da carrello
-* inviare ordine
-Abbiamo deciso di far tenere alla stessa persona tutte e cinque le stories, poiché sono tutte strettamente connesse e sarebbe stato impossibile svolgerne una senza lo sviluppo delle altre. 
+A fine sprint, abbiamo nuovamente analizzato il nostro product backlog. Dopo che a lezione abbiamo parlato di login, ci siamo resi conto di aver notevolmente sottostimato la user story "log in" e ne abbiamo aumentato la stima in ore. Il link soprastante riporta la tabella con le ore già aggiornate. 
 
 ## Sprint retrospective 
-(Commentare conclusioni del meeting, cosa ha funzionato, cosa no, adozione 
-di pratiche “agile”, dinamiche di gruppo, spunti per il prossimo sprint, etc.)
-
-Le ore dei task non comprendono tutte le ore per familiarizzare con i tool e i linguaggi che non conoscevamo prima di questo corso. 
-Questo ha portato a impiegare molte più ore delle 130 inizialmente previste. 
+In conclusione, ci sentiamo soddisfatti di come è andato questo sprint, dal momento che siamo riusciti a raggiungere il goal prefissato all'inizio. Nonostante ciò, abbiamo dedicato al progetto molto più tempo di quello che ci eravamo prefissati: le ore assegnate ai task non comprendono infatti il numeroso tempo che abbiamo impiegato per familiarizzare con i tool e i linguaggi che non conoscevamo prima di questo corso. 
+Inoltre, abbiamo diviso i tasks in base alle ore disponibili, tenendo conto degli impegni lavorativi, personali e universitari di ognuno.
+Per il prossimo sprint, ci proponiamo di scrivere il codice in maniera più compatibile con quello degli altri, ad esempio dando nomi uguali alle stesse API e variabili. 
