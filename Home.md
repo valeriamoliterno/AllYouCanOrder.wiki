@@ -8,7 +8,7 @@
 
 Link alla pagina *apiary*: _https://allyoucanorder.docs.apiary.io/#_
 
-Link alla wiki sul **product backlog**: _https://github.com/valeriamoliterno/AllYouCanOrder/wiki/Product-Backlog_
+Link alla wiki sulla **sezione generale**: _https://github.com/valeriamoliterno/AllYouCanOrder/wiki/Product-Backlog_
 
-Link alla wiki sullo **sprint #1 backlog**: _https://github.com/valeriamoliterno/AllYouCanOrder/wiki/Sprint-%231-Backlog_
+Link alla wiki sulla **sezione sprint 1**: _https://github.com/valeriamoliterno/AllYouCanOrder/wiki/Sprint-%231-Backlog_
 
