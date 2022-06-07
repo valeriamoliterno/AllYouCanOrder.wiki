@@ -25,6 +25,10 @@ Durante il primo meeting, abbiamo notato che avevamo omesso una user story che g
 https://docs.google.com/spreadsheets/d/15HwkFDyQvf7CDV1oPYXq0ebX5mT4IyqWULxFJzmwuUk/edit?usp=sharing
 
 #### Burndown chart: 
+**_Sprint#1_**
+![Immagine1](https://user-images.githubusercontent.com/90142421/172483237-4109ffad-564c-46af-87ea-f73bde6f4834.png)
+
+**_Sprint#2_**
 <img width="450" alt="burndownChart2" src="https://user-images.githubusercontent.com/90142421/172453620-c9857653-fa78-4203-8a6f-57c9e3d524d7.png">
 
 
