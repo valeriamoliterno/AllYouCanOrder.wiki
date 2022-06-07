@@ -24,9 +24,10 @@ Durante il primo meeting, abbiamo notato che avevamo omesso una user story che g
 #### Sprint backlog: https://docs.google.com/spreadsheets/d/15HwkFDyQvf7CDV1oPYXq0ebX5mT4IyqWULxFJzmwuUk/edit?usp=sharing
 
 #### Burndown chart: 
+<img width="450" alt="burndownChart2" src="https://user-images.githubusercontent.com/90142421/172453620-c9857653-fa78-4203-8a6f-57c9e3d524d7.png">
 
 
-Partendo dalle 122 inizialmente assegnate, siamo arrivati a un totale di 0 ore mancanti e abbiamo quindi svolto il 100% delle ore previste. 
+Partendo dalle 120 inizialmente assegnate, siamo arrivati a un totale di 0 ore mancanti e abbiamo quindi svolto il 100% delle ore previste. 
 
 ## Test cases 
 La tabella dei test cases è stata leggermente modificata rispetto a quella del primo sprint. 
