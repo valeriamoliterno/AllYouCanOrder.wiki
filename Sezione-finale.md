@@ -5,6 +5,9 @@ Dopo vari tentativi di utilizzo di TravisCI (e varie richieste di inserimento di
 Nonostante i testing avessero risultato positivo, l'action non veniva mai completata a causa di problemi con funzioni asincrone che non venivano terminate. 
 è possibile ritrovare lo script per l'attivazione delle actions al path "AllYouCanOrder/.github/workflows/node.js.yml"
 # stack tecnologico utilizzato
+* **jest:**
+> Utilizzato per i testing
+> https://www.npmjs.com/package/jest
 * **supertest: **
 > Utilizzato per i testing
 > https://www.npmjs.com/package/supertest
