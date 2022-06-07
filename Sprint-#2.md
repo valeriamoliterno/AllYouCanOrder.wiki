@@ -30,16 +30,38 @@ Durante il primo meeting, abbiamo notato che avevamo omesso una user story che g
 Partendo dalle 122 inizialmente assegnate, siamo arrivati a un totale di 0 ore mancanti e abbiamo quindi svolto il 100% delle ore previste. 
 
 ## Test cases 
-La tabella dei test cases è stata leggermente modificata rispetto a quella del primo sprint. In primo luogo abbiamo aggiunto tutti i controlli p 
+La tabella dei test cases è stata leggermente modificata rispetto a quella del primo sprint. 
+In particolare, 
+- abbiamo rimosso il test case del  manager, poiché il controllo della password del manager avviene per ciascuna azione del manager.
+- abbiamo aggiunto i test cases per la sezione di registrazione
+- per ciascuna azione che può essere eseguita solamente dal manager abbiamo aggiunto dei test cases per il controllo delle password
+- abbiamo aggiunto test cases per il controllo dei tokens per tutte le azioni del ristorante
+- abbiamo aggiunto test cases per il controllo di molti parametri di cui non avevamo inizialmente tenuto conto (esistenza di tavoli, piatti e ristoranti)
+
+Link alla tabella: 
+https://docs.google.com/spreadsheets/d/1--n8j630IW02FAuD_EvpXvB7nzY8n8Pj24ghEyRoTL0/edit#gid=0
 
 ## Sprint review 
-Durante il meeting, abbiamo controllato che tutto funzionasse come descritto nella sezione how to demo. 
+Durante il meeting, abbiamo controllato che fosse presente la documentazione di tutte le apis e che questa fosse adeguatamente scritta, abbiamo controllato  che tutti i test dessero i risultati attesi e che il codice funzionasse adeguatamente. In un secondo momento ci siamo assicurati che tutta la documentazione fosse presente. Infine, abbiamo fatto il deploy. 
 Non sono emerse particolari criticità. 
 
 ## Product backlog refinement 
-A fine sprint, abbiamo nuovamente analizzato il nostro product backlog. Dopo che a lezione abbiamo parlato di login, ci siamo resi conto di aver notevolmente sottostimato la user story "log in" e ne abbiamo aumentato la stima in ore. Similmente, abbiamo eliminato la user story logout, comprendendo che questo sarebbe avvenuto automaticamente una volta scaduto il token. Il link soprastante (in sprint backlog) riporta la tabella con le ore e le stories aggiornate. 
+A fine sprint, abbiamo nuovamente analizzato il nostro product backlog e ci siamo chiesti come avremmo potuto migliorarlo in vista di un terzo sprint. 
+Sarebbe sicuramente interessante aggiungere le seguenti user stories:
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
+
+cancella ordine | Come cameriere, desidero segnalare che un tavolo è stato lasciato, in modo da poter accogliere nuovi clienti
+-- | --
+aggiunta prezzo unico | Come manager, voglio poter impostare il prezzo del menu all you can eat, per semplificare ulteriormente la gestione del conto
+suddivisione pietanze | Come cliente, voglio poter vedere le pietanze del menu suddivise per categorie, per rendere più semplice la ricerca nel menu.
+pagamento dall'app | Come cliente, voglio poter pagare direttamente dall'applicazione, per non dover fare la coda alla cassa.
+
+<!--EndFragment-->
+</body>
+</html>
 
 ## Sprint retrospective 
-In conclusione, ci sentiamo soddisfatti di come è andato questo sprint, dal momento che siamo riusciti a raggiungere il goal prefissato all'inizio. Nonostante ciò, abbiamo dedicato al progetto molto più tempo di quello che ci eravamo prefissati: le ore assegnate ai task non comprendono infatti il numeroso tempo che abbiamo impiegato per familiarizzare con i tool e i linguaggi che non conoscevamo prima di questo corso. 
-Inoltre, abbiamo diviso i tasks in base alle ore disponibili, tenendo conto degli impegni lavorativi, personali e universitari di ognuno.
-Per il prossimo sprint, ci proponiamo di scrivere il codice in maniera più compatibile con quello degli altri, ad esempio dando nomi uguali alle stesse API e variabili. 
+In conclusione, ci sentiamo soddisfatti di come è andato questo sprint, dal momento che siamo riusciti a raggiungere il goal prefissato all'inizio.
