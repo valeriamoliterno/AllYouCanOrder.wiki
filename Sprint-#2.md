@@ -49,9 +49,9 @@ In particolare,
 - abbiamo aggiunto test cases per il controllo di molti parametri di cui non avevamo inizialmente tenuto conto (esistenza di tavoli, piatti e ristoranti)
 
 Link alla tabella del Secondo Sprint: 
-https://docs.google.com/spreadsheets/d/1--n8j630IW02FAuD_EvpXvB7nzY8n8Pj24ghEyRoTL0/edit#gid=0
+https://docs.google.com/spreadsheets/d/1--n8j630IW02FAuD_EvpXvB7nzY8n8Pj24ghEyRoTL0/edit?usp=sharing
 
-Per reference, aggiungiamo il link alla tabella test cases relativa al primo sprint: https://docs.google.com/spreadsheets/d/1_U0cZNYYhiEnul1EaAURhybXJwkuvUdSVVSdtYMALjU/edit#gid=0
+Per reference, aggiungiamo il link alla tabella test cases relativa al primo sprint: https://docs.google.com/spreadsheets/d/1_U0cZNYYhiEnul1EaAURhybXJwkuvUdSVVSdtYMALjU/edit?usp=sharing
 
 ## Sprint review 
 Durante il meeting, abbiamo controllato che fosse presente la documentazione di tutte le apis e che questa fosse adeguatamente scritta, abbiamo controllato  che tutti i test dessero i risultati attesi e che il codice funzionasse adeguatamente. In un secondo momento ci siamo assicurati che tutta la documentazione fosse presente. Infine, abbiamo fatto il deploy. 
