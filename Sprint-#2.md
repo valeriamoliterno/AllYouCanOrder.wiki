@@ -21,8 +21,7 @@ In primo luogo, abbiamo effettuato un meeting di due ore (1 per settimana di spr
 ### Sprint backlog
 Durante il primo meeting, abbiamo notato che avevamo omesso una user story che gestisse la registrazione alla nostra applicazione. Per questo motivo abbiamo aggiunto la User Story "registrazione". Inoltre, abbiamo deciso di eliminare la user story "ricerca", poiché abbiamo preferito dedicare tempo a testing, deploy e alla "registrazione"
 
-#### Sprint backlog: tabella aggiornata 
-
+#### Sprint backlog: https://docs.google.com/spreadsheets/d/15HwkFDyQvf7CDV1oPYXq0ebX5mT4IyqWULxFJzmwuUk/edit?usp=sharing
 
 #### Burndown chart: 
 
