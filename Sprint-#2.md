@@ -21,7 +21,8 @@ In primo luogo, abbiamo effettuato un meeting di due ore (1 per settimana di spr
 ### Sprint backlog
 Durante il primo meeting, abbiamo notato che avevamo omesso una user story che gestisse la registrazione alla nostra applicazione. Per questo motivo abbiamo aggiunto la User Story "registrazione". Inoltre, abbiamo deciso di eliminare la user story "ricerca", poiché abbiamo preferito dedicare tempo a testing, deploy e alla "registrazione"
 
-#### Sprint backlog: https://docs.google.com/spreadsheets/d/15HwkFDyQvf7CDV1oPYXq0ebX5mT4IyqWULxFJzmwuUk/edit?usp=sharing
+#### Sprint backlog: 
+https://docs.google.com/spreadsheets/d/15HwkFDyQvf7CDV1oPYXq0ebX5mT4IyqWULxFJzmwuUk/edit?usp=sharing
 
 #### Burndown chart: 
 <img width="450" alt="burndownChart2" src="https://user-images.githubusercontent.com/90142421/172453620-c9857653-fa78-4203-8a6f-57c9e3d524d7.png">
@@ -33,6 +34,7 @@ Partendo dalle 120 inizialmente assegnate, siamo arrivati a un totale di 0 ore m
 La tabella dei test cases è stata leggermente modificata rispetto a quella del primo sprint. 
 In particolare, 
 - abbiamo rimosso il test case del  manager, poiché il controllo della password del manager avviene per ciascuna azione del manager.
+- abbiamo rimosso il test case del costo, poiché questo non veniva implementato tramite apis
 - abbiamo aggiunto i test cases per la sezione di registrazione
 - per ciascuna azione che può essere eseguita solamente dal manager abbiamo aggiunto dei test cases per il controllo delle password
 - abbiamo aggiunto test cases per il controllo dei tokens per tutte le azioni del ristorante
