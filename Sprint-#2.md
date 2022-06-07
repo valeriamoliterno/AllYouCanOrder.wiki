@@ -76,3 +76,4 @@ pagamento dall'app | Come cliente, voglio poter pagare direttamente dall'applica
 
 ## Sprint retrospective 
 In conclusione, ci sentiamo soddisfatti di come è andato questo sprint, dal momento che siamo riusciti a raggiungere il goal prefissato all'inizio.
+Siamo riusciti a stimare con più precisione rispetto al primo sprint le ore da dedicare per ciascuna azione. 
