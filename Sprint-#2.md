@@ -53,8 +53,9 @@ Sarebbe sicuramente interessante aggiungere le seguenti user stories:
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
 
-cancella ordine | Come cameriere, desidero segnalare che un tavolo è stato lasciato, in modo da poter accogliere nuovi clienti
+NAME | USER STORY
 -- | --
+cancella ordine | Come cameriere, desidero segnalare che un tavolo è stato lasciato, in modo da poter accogliere nuovi clienti
 aggiunta prezzo unico | Come manager, voglio poter impostare il prezzo del menu all you can eat, per semplificare ulteriormente la gestione del conto
 suddivisione pietanze | Come cliente, voglio poter vedere le pietanze del menu suddivise per categorie, per rendere più semplice la ricerca nel menu.
 pagamento dall'app | Come cliente, voglio poter pagare direttamente dall'applicazione, per non dover fare la coda alla cassa.
@@ -62,6 +63,7 @@ pagamento dall'app | Come cliente, voglio poter pagare direttamente dall'applica
 <!--EndFragment-->
 </body>
 </html>
+
 
 ## Sprint retrospective 
 In conclusione, ci sentiamo soddisfatti di come è andato questo sprint, dal momento che siamo riusciti a raggiungere il goal prefissato all'inizio.
